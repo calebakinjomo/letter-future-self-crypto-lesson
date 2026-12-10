@@ -13,10 +13,10 @@ LETTER = (
     "\n"
     "In March I put $40 into a memecoin at 2 a.m., then spent three weeks "
     "checking its price every few minutes \u2014 in lectures, at dinner, "
-    "at 3 a.m. when I couldn't sleep. It climbed back and I sold for a "
-    "small profit. I still lost. The month was gone, and no chart gave it "
+    "at 3 a.m. when I couldn't sleep. It climbed back and I sold for "
+    "$46. I still lost. Three weeks for six dollars. The month was gone, and no chart gave it "
     "back. Now the app stays closed on weekends, and I only buy what I can "
-    "leave alone for a year. Don't trade your days for a green candle.\n"
+    "forget for a year. Don't trade your days for a green candle.\n"
     "\n"
     "\u2014 me"
 )
